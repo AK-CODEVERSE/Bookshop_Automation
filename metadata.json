@@ -1,0 +1,8 @@
+{
+  "name": "Literary Operations \u0026 Commerce(AK)",
+  "description": "High-throughput bookstore POS, shelf orchestration, archival cataloging, and inventory ledger system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
